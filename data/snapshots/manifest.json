@@ -1,5 +1,15 @@
 [
   {
+    "date": "2026-12-04",
+    "tf": "haftalik",
+    "file": "2026-12-04_haftalik.json"
+  },
+  {
+    "date": "2026-12-04",
+    "tf": "gunluk",
+    "file": "2026-12-04_gunluk.json"
+  },
+  {
     "date": "2026-12-03",
     "tf": "gunluk",
     "file": "2026-12-03_gunluk.json"
